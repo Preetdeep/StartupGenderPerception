@@ -6,8 +6,6 @@ How do people judge a startup founder's chances based on gender, age, education 
 
 **Early finding.** Ratings differ by founder gender and background, and respondents take different amounts of time depending on the profile they rate.
 
-The work was later developed into the 2026 paper on founder gender and lay evaluations of startups ("Lack of Fit Without a Penalty?"), which is tracked outside this repository.
-
 ## Files
 | File | What it is |
 |---|---|
